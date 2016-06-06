@@ -7,7 +7,7 @@ When using `IsaiahOpMode` you must name the motors by the following convention:
 
 So as a top view it would look like:
 
-FRONT (flag side)
+FRONT (flag and pusher side)
 
 `FL`    `FR`
 
